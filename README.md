@@ -3,10 +3,10 @@
 A free, daily-updated options chain data API served via GitHub Pages.
 
 ## 📊 Current Statistics
-- **Symbols:** 1522
-- **Total Contracts:** 135376
-- **Data Date:** 2026-12-17
-- **Last Updated:** 2026-12-18T13:36:50.614Z
+- **Symbols:** 1521
+- **Total Contracts:** 118984
+- **Data Date:** 2026-12-18
+- **Last Updated:** 2026-12-19T12:56:17.696Z
 
 ## 🚀 API Endpoints
 
