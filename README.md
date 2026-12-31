@@ -4,9 +4,9 @@ A free, daily-updated options chain data API served via GitHub Pages.
 
 ## 📊 Current Statistics
 - **Symbols:** 1520
-- **Total Contracts:** 111752
-- **Data Date:** 2026-12-29
-- **Last Updated:** 2026-12-30T14:52:30.938Z
+- **Total Contracts:** 111196
+- **Data Date:** 2026-12-30
+- **Last Updated:** 2026-12-31T15:03:03.972Z
 
 ## 🚀 API Endpoints
 
